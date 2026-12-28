@@ -289,47 +289,170 @@ body {
     font-size: 0.98rem;
     line-height: 1.45;
 }
+/* Frequently Asked Questions */
+.faq {
+    margin-top: 64px;
+}
 
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 24px;
+    background-color: #2d2d2d;
+    color: #fff;
+    border: none;
+    font-size: 1.4rem;
+    font-weight: 500;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.faq-question:hover {
+    background-color: #414141;
+}
+
+.faq-icon {
+    font-size: 2.2rem;
+    font-weight: 300;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.faq-answer {
+    display: none;
+    padding: 20px 24px;
+    background-color: #2d2d2d;
+    margin-top: 2px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    line-height: 1.55;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+.faq-item.open .faq-icon {
+    transform: rotate(45deg);
+}
+/* Footer & bottom CTA */
+.site-footer {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px 32px 72px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-cta {
+    max-width: 760px;
+    margin: 0 auto 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.footer-inner {
+    max-width: 1020px;
+}
+.footer-contact {
+    font-size: 1rem;
+    margin-bottom: 32px;
+}
+.footer-contact a,
+.footer-links a {
+    color: rgba(255, 255, 255, 0.72);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.footer-contact a:hover,
+.footer-links a:hover {
+    color: #fff;
+}
+.footer-links {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px 24px;
+    font-size: 0.92rem;
+    margin-bottom: 32px;
+}
+.footer-lang {
+    margin-bottom: 28px;
+}
+.footer-region {
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+}
+.footer-captcha {
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.55);
+}
+@media (max-width: 900px) {
+    .footer-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 640px) {
+    .site-footer {
+        padding: 16px 16px 56px;
+    }
+    .footer-links {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 640px) {
+    .faq-question {
+        padding: 18px 20px;
+        font-size: 1.1rem;
+    }
+    .faq-icon {
+        font-size: 1.7rem;
+    }
+}
 @media (max-width: 1024px) {
     .reasons-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
-
 @media (max-width: 640px) {
     .page-content {
         padding: 40px 16px 64px;
     }
-
     .poster-card {
         flex-basis: 155px;
     }
-
     .rank-num {
         font-size: 4.2rem;
         left: -16px;
     }
-
     .reasons-grid {
         grid-template-columns: 1fr;
     }
 }
-
-
 @media (max-width: 640px) {
     .nav {
         padding: 18px 16px;
     }
-
     .logo {
         width: 104px;
     }
-
     .signup-form {
         flex-direction: column;
         align-items: stretch;
     }
-
     .signup-form button {
         padding: 13px 18px;
     }
