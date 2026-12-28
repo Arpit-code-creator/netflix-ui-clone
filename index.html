@@ -34,5 +34,71 @@
             </form>
         </div>
     </header>
+        <main class="page-content">
+        <section class="trending" aria-labelledby="trending-heading">
+            <h2 id="trending-heading">Trending Now</h2>
+
+            <div class="carousel-wrap">
+                <div class="trending-track" id="trendingTrack">
+                    <article class="poster-card">
+                        <img src="https://occ-0-2483-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQOwej6pvggVBhaPEndvANN2-WdhY44Wx0drY7rpAS-5CFzxzh_xAh9eUDR_qdbo4Ns-T8ByhsZFY15t5BhRAocl8bT65WTmQwwTVuOUT5ZkF-pubbfk4uBQuoutJSG5hS24.webp?r=839" alt="Trending 1">
+                        <span class="rank-num" aria-hidden="true">1</span>
+                    </article>
+                    <article class="poster-card">
+                        <img src="https://occ-0-2483-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXFKw9nMC_D0adh97VDrlEktTp-rAsPIEYDc1MD2B62fp1DBV1q4ZCP87eM8r5x_Tc3cfTdUxza4XWOzOypJeLNQjwIZzUJ2mPo.webp?r=1c0" alt="Trending 2">
+                        <span class="rank-num" aria-hidden="true">2</span>
+                    </article>
+                    <article class="poster-card">
+                        <img src="https://occ-0-2483-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ6pSgmgL8NPOS6ibTALnZ4mhVyxyfT0QUsXRM3clksAheGiJJuUc5VxoalMHNqFcAkZkkHB2QXMbTxoIKnWL9bE4w4xUshzyEY.webp?r=f00" alt="Trending 3">
+                        <span class="rank-num" aria-hidden="true">3</span>
+                    </article>
+                    <article class="poster-card">
+                        <img src="https://occ-0-2483-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVO5h4XhG-5YnUuR9wdWsPoj4M5uvaykhgGPnRB8ZAoSpyDi_qpkN5K0MSZD3gMZGBa1QLxw5aoVflFtqQ96fpPOMtOh-ikIvpc7232Kd7qHgRt_4YW01GfTSA8M986B-PJR.webp?r=39e" alt="Trending 4">
+                        <span class="rank-num" aria-hidden="true">4</span>
+                    </article>
+                    <article class="poster-card">
+                        <img src="https://occ-0-2483-3647.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT68pB1xlj4RpoxnAKozLR7w61nYB8xWMUAlz6-MFJuHFaK-doIvFM_jylMhlbUEPO8hyDnP32h52cISDMdQdvC774XvuyHr9Ul-pPMrIe_lyH9IgijC-RnMPHN11a8X5o7Q.webp?r=72f" alt="Trending 5">
+                        <span class="rank-num" aria-hidden="true">5</span>
+                    </article>
+                </div>
+
+                <button type="button" class="scroll-btn" id="scrollRightBtn" aria-label="Scroll trending shows right">
+                    &gt;
+                </button>
+            </div>
+        </section>
+
+        <section class="reasons" aria-labelledby="reasons-heading">
+            <h2 id="reasons-heading">More reasons to join</h2>
+
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <h3>Enjoy on your TV</h3>
+                    <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+                </div>
+                <div class="reason-card">
+                    <h3>Download your shows to watch offline</h3>
+                    <p>Save your favourites easily and always have something to watch.</p>
+                </div>
+                <div class="reason-card">
+                    <h3>Watch everywhere</h3>
+                    <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                </div>
+                <div class="reason-card">
+                    <h3>Create profiles for kids</h3>
+                    <p>Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const track = document.getElementById('trendingTrack');
+        const scrollBtn = document.getElementById('scrollRightBtn');
+
+        scrollBtn.addEventListener('click', () => {
+            track.scrollBy({ left: 320, behavior: 'smooth' });
+        });
+    </script>
 </body>
 </html>

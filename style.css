@@ -178,6 +178,142 @@ body {
     outline: 2px solid #fff;
     outline-offset: 2px;
 }
+.page-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 56px 32px 80px;
+}
+
+.page-content h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Trending Now carousel */
+.carousel-wrap {
+    position: relative;
+}
+
+.trending-track {
+    display: flex;
+    gap: 36px;
+    padding: 8px 48px 8px 18px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.trending-track::-webkit-scrollbar {
+    display: none;
+}
+
+.poster-card {
+    position: relative;
+    flex: 0 0 210px;
+    aspect-ratio: 2 / 3;
+    border-radius: 10px;
+}
+
+.poster-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.rank-num {
+    position: absolute;
+    left: -22px;
+    bottom: -6px;
+    font-size: 5.5rem;
+    font-weight: 900;
+    line-height: 0.9;
+    color: #000;
+    -webkit-text-stroke: 2px #fff;
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.8);
+    pointer-events: none;
+}
+
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 120px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.scroll-btn:hover {
+    background: rgba(255, 255, 255, 0.26);
+}
+
+/* More reasons to join */
+.reasons {
+    margin-top: 64px;
+}
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.reason-card {
+    min-height: 270px;
+    padding: 24px 20px;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #192247 0%, #21122e 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.reason-card h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.reason-card p {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.98rem;
+    line-height: 1.45;
+}
+
+@media (max-width: 1024px) {
+    .reasons-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .page-content {
+        padding: 40px 16px 64px;
+    }
+
+    .poster-card {
+        flex-basis: 155px;
+    }
+
+    .rank-num {
+        font-size: 4.2rem;
+        left: -16px;
+    }
+
+    .reasons-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
 
 @media (max-width: 640px) {
